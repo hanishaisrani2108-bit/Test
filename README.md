@@ -1,2 +1,2 @@
 # Test
-This contails all the codes for the hackathon mcq's..
+Here the mcq's.ipynb file contains all the work..
